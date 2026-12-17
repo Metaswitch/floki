@@ -1,8 +1,8 @@
 {
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "13.0.1",
-    "@semantic-release/exec": "7.1.0",
-    "@semantic-release/release-notes-generator": "14.1.1",
-    "semantic-release": "25.0.9"
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/exec": "8.0.0",
+    "@semantic-release/release-notes-generator": "15.0.1",
+    "semantic-release": "26.0.2"
   }
 }
